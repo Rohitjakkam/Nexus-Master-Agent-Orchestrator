@@ -1,0 +1,5 @@
+{
+  "name": "Nexus: Master Agent Orchestrator",
+  "description": "An intelligent central controller that decomposes complex queries into actionable subtasks, distributes them to specialized AI agents, and synthesizes the results into a coherent solution.",
+  "requestFramePermissions": []
+}
